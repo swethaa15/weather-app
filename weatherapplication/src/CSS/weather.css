@@ -1,0 +1,151 @@
+/* Container styling */
+.weather-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Centers both search bar and forecast */
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  /* Themes */
+  .weather-container.light {
+    background-image: url('../images/day.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+  .weather-container.dark {
+    background-image: url('../images/night.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+  /* Header section */
+  .header {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Text color based on theme */
+.weather-container.light {
+
+  color: #000; /* Black text for day */
+}
+
+
+
+.weather-container.dark {
+  color: #fff; /* White text for night */
+}
+
+  
+  /* Theme toggle button */
+  .theme-toggle {
+    border: 1px solid currentColor;
+    background: transparent;
+    padding: 0.4rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: inherit;
+    transition: background 0.3s;
+  }
+  
+  .theme-toggle:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Centered Search Bar */
+  .search-bar {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  .search-bar input {
+    flex: 1;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  .search-button {
+    background-color: #007bff;
+    border: none;
+    padding: 0.6rem;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+  }
+  
+  /* Centering the weather card */
+  .weather-card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+  
+  /* Weather card styles */
+  .weather-card {
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  .weather-container.light .weather-card {
+    background: rgba(0, 0, 0, 0.05);
+  }
+  
+  .weather-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .weather-icon {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .temperature {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  .feels-like {
+    font-size: 1rem;
+    color: #ffd1d1;
+
+  }
+  
+  .weather-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+  
+  .detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .icon {
+    color: inherit;
+  }
+  
